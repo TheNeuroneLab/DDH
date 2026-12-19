@@ -1,0 +1,53 @@
+{
+  "early_source": {
+    "source_sha256": "93d1d994b2b077d4224144efc47fb8d3842d78d11bab51f3ab4bbc8df3ee9cb5",
+    "raw_snapshot_rows": 1026,
+    "rows_through_cutoff": 1026,
+    "candidate_rows": 896,
+    "nonstandard_or_small": 1,
+    "missing_or_invalid": 1,
+    "competitive_totals_do_not_reconcile": 0,
+    "included": 894,
+    "matched_addenda": 770,
+    "unmatched_addenda": 0,
+    "parse_issue_count": 0,
+    "download_issue_count": 0
+  },
+  "december_source": {
+    "source_sha256": "3e92e58e5595975a723c4c6e122363ea6774a90ebd8c4e1a741fba03213e68c5",
+    "raw_snapshot_rows": 6068,
+    "v2_sha256": "df20823d7524bb113d2735af3eb6eafec83448e1068e22e2a408b684dc9d67b9",
+    "v2_rows_through_cutoff": 17,
+    "v2_legacy_key_overlap": 0,
+    "v2_nonmissing_field_conflicts": {},
+    "rows_through_cutoff": 6085,
+    "bills": {
+      "candidate_rows": 14,
+      "nonstandard_or_small": 0,
+      "missing_or_invalid": 0,
+      "competitive_totals_do_not_reconcile": 0,
+      "included": 14
+    },
+    "nominal": {
+      "candidate_rows": 3,
+      "nonstandard_or_small": 0,
+      "missing_or_invalid": 0,
+      "competitive_totals_do_not_reconcile": 0,
+      "included": 3
+    },
+    "tips": {
+      "candidate_rows": 0,
+      "nonstandard_or_small": 0,
+      "missing_or_invalid": 0,
+      "competitive_totals_do_not_reconcile": 0,
+      "included": 0
+    }
+  },
+  "bill_auctions": 4677,
+  "bill_lp_endpoints": 37416,
+  "maximum_lp_error": 4.440892098500626e-16,
+  "rates_enumerated": 307,
+  "lots_enumerated_per_rate": 200000,
+  "maximum_lot_floor_error": 0.0,
+  "cpu_workers": 12
+}

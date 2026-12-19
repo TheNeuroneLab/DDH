@@ -1,0 +1,29 @@
+{
+  "source_sha256": "3e92e58e5595975a723c4c6e122363ea6774a90ebd8c4e1a741fba03213e68c5",
+  "raw_snapshot_rows": 6068,
+  "rows_through_cutoff": 5722,
+  "nominal": {
+    "candidate_rows": 1291,
+    "nonstandard_or_small": 2,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 0,
+    "included": 1289
+  },
+  "tips": {
+    "candidate_rows": 198,
+    "nonstandard_or_small": 1,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 0,
+    "included": 197
+  },
+  "bills": {
+    "candidate_rows": 3476,
+    "nonstandard_or_small": 2,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 1,
+    "included": 3473
+  },
+  "scope": "historical",
+  "latest_auction_date": "2025-12-31",
+  "workers": 12
+}

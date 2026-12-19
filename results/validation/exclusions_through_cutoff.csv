@@ -1,0 +1,7 @@
+auction_date,cusip,tenor,reason,product
+2019-06-21,9128286T2,10-Year,nonstandard_or_small,nominal
+2021-12-02,912810TC2,20-Year,nonstandard_or_small,nominal
+2020-07-10,912828ZJ2,5-Year,nonstandard_or_small,tips
+2012-10-29,9127956U0,4-Week,nonstandard_or_small,bills
+2015-01-26,912796EW5,4-Week,nonstandard_or_small,bills
+2009-01-26,912795L66,13-Week,competitive_totals_do_not_reconcile,bills

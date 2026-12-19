@@ -1,0 +1,3 @@
+auction_date,cusip,tenor,reason
+2004-11-19,912795RR4,4-Week,nonstandard_or_small
+2006-05-16,912795XG1,4-Week,missing_or_invalid

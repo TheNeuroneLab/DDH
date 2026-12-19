@@ -1,0 +1,67 @@
+{
+  "continuous_books": 600000,
+  "continuous_failures": 0,
+  "continuous_lp_problems": 4800,
+  "rounded_capped_books": 600000,
+  "rounded_exact_rate_failures": 8,
+  "rounded_relaxed_rate_failures": 0,
+  "rounded_nearest_lot_failures": 0,
+  "rounded_cap_hits": 592471,
+  "rounded_books_with_material_gap": 308996,
+  "rounded_relaxed_material_certificates": 8934,
+  "continuous_mean_interval_width": 0.11359843703662705,
+  "continuous_max_lp_error": 1.1102230246251565e-16,
+  "empirical_auctions_checked": 1366,
+  "empirical_lp_problems": 10928,
+  "empirical_max_lp_error": 1.1102230246251565e-16,
+  "cpu_workers": 12,
+  "identical_disclosures": {
+    "books": [
+      [
+        [
+          5,
+          10,
+          30,
+          25
+        ],
+        [
+          0,
+          30,
+          0,
+          25
+        ],
+        [
+          0,
+          40,
+          0,
+          20
+        ]
+      ],
+      [
+        [
+          5,
+          25,
+          0,
+          40
+        ],
+        [
+          0,
+          5,
+          50,
+          0
+        ],
+        [
+          0,
+          35,
+          10,
+          15
+        ]
+      ]
+    ],
+    "proration": 0.5,
+    "shortfalls": [
+      0.30000000000000004,
+      0.0
+    ]
+  }
+}

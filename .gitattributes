@@ -1,0 +1,5 @@
+# Preserve exact Treasury snapshot and result bytes across platforms.
+*.json -text
+*.csv -text
+*.html -text
+*.pdf binary

@@ -1,0 +1,33 @@
+{
+  "source_sha256": "3e92e58e5595975a723c4c6e122363ea6774a90ebd8c4e1a741fba03213e68c5",
+  "raw_snapshot_rows": 6068,
+  "v2_sha256": "3d47f28c921aa7206224d03d9012868f60c6b666733185f762df86be5722454d",
+  "v2_rows_through_cutoff": 74,
+  "v2_legacy_key_overlap": 22,
+  "v2_nonmissing_field_conflicts": {},
+  "rows_through_cutoff": 6120,
+  "nominal": {
+    "candidate_rows": 1368,
+    "nonstandard_or_small": 2,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 0,
+    "included": 1366
+  },
+  "tips": {
+    "candidate_rows": 209,
+    "nonstandard_or_small": 1,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 0,
+    "included": 208
+  },
+  "bills": {
+    "candidate_rows": 3772,
+    "nonstandard_or_small": 2,
+    "missing_or_invalid": 0,
+    "competitive_totals_do_not_reconcile": 1,
+    "included": 3769
+  },
+  "scope": "validation",
+  "latest_auction_date": "2026-11-30",
+  "workers": 12
+}
